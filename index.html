@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Battleship vs AI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <h1>⚓ Battleship</h1>
+    <p class="tagline">Sink the enemy fleet before it sinks yours.</p>
+  </header>
+
+  <main class="game">
+    <section class="status-panel">
+      <p id="status" class="status">Place your ships to begin.</p>
+      <div class="controls" id="setup-controls">
+        <button id="rotate-btn" type="button">Rotate ship (now: Horizontal)</button>
+        <button id="random-btn" type="button">Place randomly</button>
+        <button id="reset-btn" type="button">Reset board</button>
+        <button id="start-btn" type="button" disabled>Start game</button>
+      </div>
+      <div class="controls hidden" id="play-controls">
+        <button id="new-game-btn" type="button">New game</button>
+      </div>
+      <ul class="ship-tray" id="ship-tray"></ul>
+    </section>
+
+    <section class="boards">
+      <div class="board-wrap">
+        <h2>Your waters</h2>
+        <div class="board" id="player-board" aria-label="Your board"></div>
+      </div>
+      <div class="board-wrap">
+        <h2>Enemy waters</h2>
+        <div class="board" id="enemy-board" aria-label="Enemy board"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Hover the placement grid while setting up, then click to drop a ship. Click enemy cells to fire.</p>
+  </footer>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
